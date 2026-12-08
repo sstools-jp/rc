@@ -71,6 +71,8 @@ export const REBAR_MATERIALS = [
   { name: "SM490Y", yieldStrength_NPerMm2: 490 },
   { name: "SM520", yieldStrength_NPerMm2: 520 },
   { name: "SM570", yieldStrength_NPerMm2: 570 },
+  { name: "S35CN", yieldStrength_NPerMm2: 305 },
+  { name: "S45CN", yieldStrength_NPerMm2: 345 },
 ] as const;
 
 /** 鉄筋材質名の型 */
